@@ -32,9 +32,10 @@ Wymagany jest Python oraz biblioteki:
 Pobranie repozytorium i instalacja zależności:
 
 ```bash
-git clone https://github.com/werner2011/Protein-Contact-Map.git
-cd Protein-Contact-Map
+git clone https://github.com/werner2011/Laboratorium3-Zad1.git
+cd Laboratorium3-Zad1
 python -m pip install -r requirements.txt
+python contact_map.py
 ```
 
 ## 4. Uruchomienie programu
@@ -63,7 +64,7 @@ Czarne punkty oznaczają występowanie kontaktu przestrzennego, natomiast białe
 ## 6. Struktura projektu
 
 ```text
-Protein-Contact-Map/
+Laboratorium3-Zad1/
 ├── contact_map.py
 ├── 4YWO.pdb
 ├── requirements.txt
