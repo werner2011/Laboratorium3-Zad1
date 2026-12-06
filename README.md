@@ -1,4 +1,4 @@
-# Mapa kontaktów białka – Protein Contact Map
+# Mapa kontaktów białka - Protein Contact Map
 
 **Bioinformatyka strukturalna – Laboratorium 3, zadanie 1**
 
